@@ -5,4 +5,8 @@ https://linuxize.com/post/how-to-install-tomcat-9-on-ubuntu-18-04/#step-3-instal
 
 Tomcat server By Default Password
 
-admin password
+USERNAME : admin 
+PASSWORD : password
+------------------------------
+
+
